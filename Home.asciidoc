@@ -1,0 +1,9 @@
+Cara Install tools Nya:
+$pkg  update && pkg uprade
+$pkg install git
+$git clone https://github.com/tampansky/dowloadersky
+$cd dowloadersky
+$bash install
+Tunggu sampai instalasi selesai.
+Masukan Link Yang Ingin Klead Download...
+Dan Extensi sekalian ya..
